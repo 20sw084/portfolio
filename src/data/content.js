@@ -110,7 +110,7 @@ export const education = [
   {
     school: "Università degli Studi dell'Aquila",
     degree: 'Laurea Magistrale, Computer and Systems Engineering',
-    period: 'Nov 2025–Jul 2026',
+    period: 'Sep 2025–Jul 2026',
     note: 'Grade: 27/30. Two-year, 120 ECTS programme taught entirely in English. Coursework in distributed systems, software architecture, advanced algorithms and applied mathematics for engineering.',
   },
   {
