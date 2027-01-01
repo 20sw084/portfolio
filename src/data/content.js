@@ -59,8 +59,9 @@ export const experience = [
       'Built and shipped production features across the stack, including multi-tenant virtual account management, crypto-to-fiat conversion modules, and high-limit card issuance UI using Nest.js, React, Tailwind CSS, and PostgreSQL, reducing partner fintech integration time from 3 months to 5 days.',
       'Designed and integrated REST API orchestration connecting U.S./EU banking rails, SAFE Trust custody, and third-party liquidity providers, which enabled multi-asset settlement and cut manual compliance & data handling by 25 hours/week.',
       'Strengthened delivery reliability by introducing event-driven audit logging, automated KYC/AML abstractions, and SOC 2-ready access controls, accelerating target MVP delivery from 6 months to under 5 months and reducing production release defects by 45%.',
+      'Designed and implemented unit and integration testing frameworks, deployed services on Microsoft Azure and Google Cloud Platform (GCP), and streamlined CI/CD pipelines with cross-functional teams.',
     ],
-    tags: ['Nest.js', 'React', 'Tailwind', 'PostgreSQL', 'REST APIs'],
+    tags: ['Nest.js', 'React', 'Tailwind', 'PostgreSQL', 'GCP', 'CI/CD', 'Testing'],
   },
   {
     company: 'Upwork',
