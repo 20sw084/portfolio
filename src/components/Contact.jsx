@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { FiCopy, FiCheck, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
+import { FiCopy, FiCheck, FiGithub, FiLinkedin, FiMail, FiPhone } from 'react-icons/fi'
 import { SiUpwork } from 'react-icons/si'
 import { profile } from '../data/content'
 
@@ -58,9 +58,18 @@ export default function Contact() {
           <a className="contact-social" href={`mailto:${profile.email}`} aria-label="Email">
             <FiMail />
           </a>
+          <a className="contact-social" href={`tel:${profile.phone.replace(/\s/g, '')}`} aria-label="Phone">
+            <FiPhone />
+          </a>
         </div>
 
-        <div className="contact-location mono">{profile.location} · working EU hours, overlapping US</div>
+        <div className="contact-location mono">
+          <a href={`tel:${profile.phone.replace(/\s/g, '')}`}>{profile.phone}</a>
+          <br />
+          {profile.address}
+          <br />
+          Working EU hours, overlapping US
+        </div>
       </motion.div>
     </section>
   )
